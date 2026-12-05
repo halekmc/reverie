@@ -2,7 +2,7 @@
 
 A local-first vision board studio that runs in the browser, with no account needed. Editorial and scrapbook templates, a full canvas editor, a photo-to-sticker maker and print-ready export — all on your device, with no API keys.
 
-*[Türkçe açıklama aşağıda](#türkçe)*
+**Live:** https://reverie-eta-bice.vercel.app · *[Türkçe açıklama aşağıda](#türkçe)*
 
 ![Landing page](docs/screenshots/landing.jpg)
 
@@ -94,6 +94,8 @@ To add a language, add a dictionary under `src/i18n/` and an entry in `LANGS`; m
 ---
 
 ## Türkçe
+
+**Canlı:** https://reverie-eta-bice.vercel.app
 
 **Reverie**, tarayıcıda çalışan ve hesap gerektirmeyen bir vizyon panosu (vision board) atölyesidir. Editoryal ve scrapbook şablonları, tam donanımlı bir tuval editörü, Akıllı Yerleşim, fotoğraftan sticker kesme ve baskıya hazır dışa aktarma sunar; hepsi cihazında, hiçbir API anahtarı olmadan.
 
