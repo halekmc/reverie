@@ -1,0 +1,21 @@
+// Helpers that resolve labels for data-driven items (templates, categories, stickers…)
+// through the central dictionaries. English values in the data files are fallbacks only.
+import { tx } from './index'
+
+export const tplName = (id: string, fb = id) => tx(`tpl.${id}.name`, fb)
+export const tplBlurb = (id: string, fb = '') => tx(`tpl.${id}.blurb`, fb)
+export const catLabel = (id: string, fb = id) => tx(`cat.${id}`, fb)
+export const galTitle = (id: string, fb = id) => tx(`gal.${id}`, fb)
+export const tagLabel = (tag: string) => tx(`gtag.${tag}`, tag)
+export const themeLabel = (id: string, fb = id) => tx(`theme.${id}`, fb)
+export const stickerName = (id: string, fb = id) => tx(`stk.${id}`, fb)
+export const stickerCat = (c: string) => tx(`scat.${c}`, c)
+export const formatLabel = (id: string, fb = id) => tx(`fmt.${id}`, fb)
+export const groupLabel = (g: string) => tx(`grp.${g}`, g)
+export const presetLabel = (id: string, fb = id) => tx(`preset.${id}`, fb)
+export const textureLabel = (id: string, fb = id) => tx(`tex.${id}`, fb)
+export const patternLabel = (id: string, fb = id) => tx(`pat.${id}`, fb)
+export const filterLabel = (id: string, fb = id) => tx(`flt.${id}`, fb)
+export const layoutLabel = (id: string, fb = id) => tx(`ls.${id}.label`, fb)
+export const layoutHint = (id: string, fb = '') => tx(`ls.${id}.hint`, fb)
+export const fontGroupLabel = (g: string) => tx(`fgroup.${g}`, g)
