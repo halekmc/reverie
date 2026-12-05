@@ -2,7 +2,7 @@
 
 A local-first vision board studio that runs in the browser, with no account needed. Editorial and scrapbook templates, a full canvas editor, a photo-to-sticker maker and print-ready export — all on your device, with no API keys.
 
-**Live:** https://reverie-eta-bice.vercel.app · *[Türkçe açıklama aşağıda](#türkçe)*
+**Live:** https://visionboard-studio.vercel.app · *[Türkçe açıklama aşağıda](#türkçe)*
 
 ![Landing page](docs/screenshots/landing.jpg)
 
@@ -34,22 +34,6 @@ npm run build && npm start   # production: dist/ + the API on PORT (default 4173
 
 Before `npm run dev` and `npm run build`, the MediaPipe WASM files are copied automatically from `node_modules` to `public/mediapipe/wasm/` (`scripts/copy-mediapipe.mjs`).
 
-## Deploying to Vercel
-
-The project is ready for Vercel; no environment variables are needed.
-
-- The static site is served from `dist/`, and every page falls back to `index.html` as an SPA (`vercel.json`).
-- Image search runs through the `api/images.js` serverless function (`/api/images/providers | search | file`).
-- Because of Vercel's response size limit, proxied images are capped at 4.3 MB there.
-
-```bash
-npm i -g vercel
-vercel          # preview
-vercel --prod   # production
-```
-
-Or import the GitHub repository from the Vercel dashboard; settings are read from `vercel.json`.
-
 ## How the sticker maker works
 
 Everything happens in the browser on a canvas. Smart select uses Google MediaPipe's **Interactive Segmenter** task with the **MagicTouch** model (`@mediapipe/tasks-vision`, Apache-2.0). The runtime (~15 MB WASM) and the model (~6 MB) are served from `public/mediapipe/` and only downloaded the first time smart select is used. Photos never leave the device.
@@ -80,7 +64,7 @@ src/editor    editor state (undo / redo, autosave), canvas, panels, sticker make
 src/pages     landing, templates, inspiration, my boards, guide
 src/i18n      dictionaries (en.ts, tr.ts) and guide content (guide.en.ts, guide.tr.ts)
 server/       image search API (dev middleware + production server)
-api/          Vercel serverless function
+api/          serverless function for the image search API
 ```
 
 To add a language, add a dictionary under `src/i18n/` and an entry in `LANGS`; missing keys fail the build.
@@ -95,7 +79,7 @@ To add a language, add a dictionary under `src/i18n/` and an entry in `LANGS`; m
 
 ## Türkçe
 
-**Canlı:** https://reverie-eta-bice.vercel.app
+**Canlı:** https://visionboard-studio.vercel.app
 
 **Reverie**, tarayıcıda çalışan ve hesap gerektirmeyen bir vizyon panosu (vision board) atölyesidir. Editoryal ve scrapbook şablonları, tam donanımlı bir tuval editörü, Akıllı Yerleşim, fotoğraftan sticker kesme ve baskıya hazır dışa aktarma sunar; hepsi cihazında, hiçbir API anahtarı olmadan.
 
@@ -118,10 +102,6 @@ npm install
 npm run dev                  # http://localhost:5173 (görsel arama API'si dahil)
 npm run build && npm start   # üretim: dist/ + API, PORT (varsayılan 4173)
 ```
-
-### Vercel'e yayınlama
-
-Proje Vercel için hazırdır, ortam değişkeni gerekmez. Statik site `dist/` klasöründen sunulur, görsel arama `api/images.js` sunucusuz fonksiyonu üzerinden çalışır. `vercel --prod` komutuyla ya da GitHub deposunu Vercel panelinden içe aktararak yayınlayabilirsin.
 
 ### Gizlilik ve lisanslar
 
