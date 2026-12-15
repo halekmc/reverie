@@ -34,6 +34,8 @@ export const en = {
   'footer.boards': 'My boards',
   'footer.know': 'Good to know',
   'footer.privacy': 'Your boards and photos are stored privately in this browser. No account needed.',
+  'footer.privacyLink': 'Privacy policy',
+  'footer.supportLink': 'Support',
   'footer.credits': 'Sample photography from Unsplash via Lorem Picsum. Image search through Openverse and Wikimedia Commons (no account or key needed).',
 
   // ---------- errors shared by pages ----------
