@@ -8,6 +8,7 @@ import Inspiration from './pages/Inspiration'
 import MyBoards from './pages/MyBoards'
 import Guide from './pages/Guide'
 import EditorPage from './editor/EditorPage'
+import { Privacy, Support } from './pages/Legal'
 import { Toaster } from './components/Toast'
 import { ensureFonts } from './lib/fonts'
 import { requestPersistentStorage } from './lib/db'
@@ -49,6 +50,8 @@ createRoot(document.getElementById('root')!).render(
         <Route path="/boards" element={<MyBoards />} />
         <Route path="/guide" element={<Guide />} />
         <Route path="/editor/:id" element={<EditorPage />} />
+        <Route path="/privacy" element={<Privacy />} />
+        <Route path="/support" element={<Support />} />
         <Route path="*" element={<Landing />} />
       </Routes>
       <Toaster />

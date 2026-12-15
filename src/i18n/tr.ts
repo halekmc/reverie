@@ -35,6 +35,8 @@ export const tr: Dict = {
   'footer.boards': 'Panolarım',
   'footer.know': 'Bilmekte fayda var',
   'footer.privacy': 'Panoların ve fotoğrafların bu tarayıcıda gizli olarak saklanır. Hesap gerekmez.',
+  'footer.privacyLink': 'Gizlilik politikası',
+  'footer.supportLink': 'Destek',
   'footer.credits': 'Örnek fotoğraflar Lorem Picsum aracılığıyla Unsplash’tan. Görsel arama Openverse ve Wikimedia Commons üzerinden yapılır (hesap ya da anahtar gerekmez).',
 
   'error.createBoard': 'Pano oluşturulamadı — bu tarayıcıda depolama kullanılabilir mi?',

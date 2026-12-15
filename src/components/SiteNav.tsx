@@ -83,6 +83,10 @@ export function SiteFooter() {
           <div className="eyebrow mb-3">{t('footer.know')}</div>
           <p>{t('footer.privacy')}</p>
           <p className="mt-2 text-xs">{t('footer.credits')}</p>
+          <p className="mt-3 flex gap-4 text-[var(--ink)]">
+            <Link to="/privacy" className="hover:underline">{t('footer.privacyLink')}</Link>
+            <Link to="/support" className="hover:underline">{t('footer.supportLink')}</Link>
+          </p>
         </div>
       </div>
     </footer>
