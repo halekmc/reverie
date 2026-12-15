@@ -145,7 +145,7 @@ const supportEn: LegalPage = {
       id: 'backup',
       title: 'How do I back up or move a board?',
       body: [
-        'Open the board, tap the More menu and choose Export. A project file keeps everything editable and can be opened again in the app or on the website. You can also export an image or a print-ready PDF.',
+        'In the app, open the board, tap the More menu and choose Export. A Reverie project file keeps everything editable and opens in the app on any iPhone or iPad. You can also export an image or a print-ready PDF, in the app and on the website.',
       ],
     },
     {
@@ -192,7 +192,7 @@ const supportTr: LegalPage = {
       id: 'backup',
       title: 'Bir panoyu nasıl yedeklerim ya da taşırım?',
       body: [
-        'Panoyu aç, Diğer menüsüne dokun ve Dışa aktar’ı seç. Proje dosyası her şeyi düzenlenebilir halde tutar; uygulamada ya da web sitesinde yeniden açılabilir. Görsel ya da baskıya hazır PDF olarak da dışa aktarabilirsin.',
+        'Uygulamada panoyu aç, Diğer menüsüne dokun ve Dışa aktar’ı seç. Reverie proje dosyası her şeyi düzenlenebilir halde tutar ve herhangi bir iPhone ya da iPad’deki uygulamada açılır. Uygulamada ve web sitesinde görsel ya da baskıya hazır PDF olarak da dışa aktarabilirsin.',
       ],
     },
     {
